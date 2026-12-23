@@ -1,4 +1,4 @@
-# 📉 Telco Customer Churn — Prediction & Retention Strategy
+# Telco Customer Churn — Prediction & Retention Strategy
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mahamoudhassan-glitch/telco-churn-analysis/blob/main/telco_churn_analysis.ipynb)
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
@@ -175,7 +175,7 @@ A telecom provider is losing customers every month. Winning a new customer usual
 
 ## Advanced Modelling
 
-Notebook: [`telco_churn_advanced.ipynb`](telco_churn_advanced.ipynb) — runs in a few minutes on Colab.
+Notebook: [`telco_churn_advanced.ipynb`](telco_churn_experiments.ipynb) — runs in a few minutes on Colab.
 
 | Step | Method | Result |
 |------|--------|--------|
